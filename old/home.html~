@@ -1,0 +1,81 @@
+<HTML>
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=unicode">
+  <title>home.html</title>
+</head>
+
+<body>
+<table>
+<br>
+<tr>
+<td width="400">
+ <h1><Big><font size="4" face="Arial">
+Dr. Benjamin Koch<br><br>
+Assistant Professor
+</font>
+ </Big></h1>
+</td>
+<td rowspan="2">
+ <h2><font face="Arial"><img height="150"  src="Bilder/BenjaminKoch.jpg">
+ </font>
+ </h2>
+</td>
+</tr>
+<tr>
+<td>
+ <h2>
+<!!hallo f&uuml;r>
+</h2>
+</td>
+</tr>
+</table>
+<font face="Arial"><br>
+</font>
+<table border="0" style="width: 680px;" cellpadding="2" cellspacing="2">
+  <tbody>
+
+    <tr>
+      <td><font face="Arial"><font size="4">
+Departamento de F&iacute;sica
+<br style="font-family: adobe-times-iso10646-1;">
+       Pontificia Universidad Cat&oacute;lica<br
+ style="font-family: adobe-times-iso10646-1;">
+        Av. Vicu&ntilde;a Mackenna 4860
+<br style="font-family: adobe-times-iso10646-1;">
+        Santiago<br
+ style="font-family: adobe-times-iso10646-1;">
+        Chile
+      </font></td>
+      <td style="vertical-align: top; text-align: left;">
+<font face="Arial"><font size="4">
+<br style="font-family: adobe-times-iso10646-1;">
+Phone: ++56(0)2354-4476
+<br>
+<br>
+<img
+ style="width: 301px; height: 21px;" alt="email address as jpg"
+ src="Bilder/Email.jpg">
+        </font>
+      </td>
+    </tr>
+  </tbody>
+
+</table>
+<hr>
+<br>
+<ul style="font-family: adobe-times-iso10646-1;">
+  <h3 style="font-weight: normal;"><font
+ size="4" face="Arial">
+  Personal information: 
+<a href="Dokumente/cvBenjaminKoch2012.pdf">CV </a>and list of 
+<a href="Dokumente/publications12.pdf"> publications</a><br><br>
+See also the hompage of our working group 
+<a href="http://srv2.fis.puc.cl/~atlasandino/" target="blank">Atlas Andino</a>.<br><br>
+  Further information:
+ Our weekly seminar on gravitational and particle physics  <a
+href="Dokumente/Graviticulas.pdf">Graviticulas</a>.
+  </font> </h3>
+</ul>
+
+</body>
+</HTML>

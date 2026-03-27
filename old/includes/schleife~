@@ -1,0 +1,16 @@
+        echo "Breche Zeile\n<br>";
+        echo "KleineRechnung:<br>";
+        $i=3;
+        $j=32;
+        $t="<br>dieseVarIstEinText";
+        echo $i."+".$j."=";
+        echo ($i+$j);
+        while($i<15)
+        {
+         echo $t;
+         ++$i;
+         if ($i==8)
+         {
+          echo $i;
+         }
+        }
